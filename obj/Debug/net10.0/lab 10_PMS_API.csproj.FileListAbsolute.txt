@@ -1,0 +1,9 @@
+C:\Users\HABIB QURESHI\source\repos\lab 10_PMS_API\lab 10_PMS_API\obj\Debug\net10.0\lab 10_PMS_API.csproj.AssemblyReference.cache
+C:\Users\HABIB QURESHI\source\repos\lab 10_PMS_API\lab 10_PMS_API\obj\Debug\net10.0\rpswa.dswa.cache.json
+C:\Users\HABIB QURESHI\source\repos\lab 10_PMS_API\lab 10_PMS_API\obj\Debug\net10.0\lab 10_PMS_API.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HABIB QURESHI\source\repos\lab 10_PMS_API\lab 10_PMS_API\obj\Debug\net10.0\lab 10_PMS_API.AssemblyInfoInputs.cache
+C:\Users\HABIB QURESHI\source\repos\lab 10_PMS_API\lab 10_PMS_API\obj\Debug\net10.0\lab 10_PMS_API.AssemblyInfo.cs
+C:\Users\HABIB QURESHI\source\repos\lab 10_PMS_API\lab 10_PMS_API\obj\Debug\net10.0\lab 10_PMS_API.csproj.CoreCompileInputs.cache
+C:\Users\HABIB QURESHI\source\repos\lab 10_PMS_API\lab 10_PMS_API\obj\Debug\net10.0\lab 10_PMS_API.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\HABIB QURESHI\source\repos\lab 10_PMS_API\lab 10_PMS_API\obj\Debug\net10.0\lab 10_PMS_API.RazorAssemblyInfo.cache
+C:\Users\HABIB QURESHI\source\repos\lab 10_PMS_API\lab 10_PMS_API\obj\Debug\net10.0\lab 10_PMS_API.RazorAssemblyInfo.cs
